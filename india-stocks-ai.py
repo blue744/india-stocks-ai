@@ -178,7 +178,7 @@ if watchlist:
             "Price": "{:.2f}",
             "Change": "{:+.2f}",
             "Change %": "{:+.2f}%"
-        }).applymap(color_change, subset=["Change", "Change %"])
+        }).map(color_change, subset=["Change", "Change %"])
         st.dataframe(styled, use_container_width=True, hide_index=True)
     else:
         st.info("No valid tickers found in watchlist.")
